@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>CNB Guatemala · WebAR · Primero Básico · DianaMorales03</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:"Segoe UI",sans-serif;background:#0F172A;color:#fff;}
+    header{background:linear-gradient(135deg,#1E3A8A,#312E81);padding:28px 20px;text-align:center;}
+    header h1{font-size:22px;margin-bottom:6px;}
+    header p{font-size:13px;opacity:.8;}
+    .badge{display:inline-block;background:#F59E0B;color:#000;padding:4px 12px;border-radius:20px;font-size:11px;font-weight:700;margin-top:8px;}
+    .user-badge{display:inline-block;background:#22C55E;color:#000;padding:4px 12px;border-radius:20px;font-size:11px;font-weight:700;margin-top:6px;margin-left:6px;}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;padding:20px;max-width:1200px;margin:0 auto;}
+    .card{background:#1E293B;border-radius:12px;overflow:hidden;}
+    .card-header{display:flex;align-items:center;gap:10px;padding:12px 14px;}
+    .emoji{font-size:24px;flex-shrink:0;}
+    .curso{font-size:12px;font-weight:700;color:#fff;}
+    .tema{font-size:11px;color:rgba(255,255,255,.7);font-style:italic;}
+    .num{margin-left:auto;font-size:20px;font-weight:700;color:rgba(255,255,255,.3);}
+    .card-body{display:flex;align-items:center;gap:14px;padding:14px;background:#fff;}
+    .qr-img{width:110px;height:auto;border-radius:6px;flex-shrink:0;}
+    .info{flex:1;}
+    .bloque{font-size:11px;color:#64748B;margin-bottom:6px;}
+    .btn{display:block;text-align:center;padding:8px 12px;border-radius:8px;color:#fff;font-size:12px;font-weight:600;text-decoration:none;margin-bottom:6px;}
+    .url-small{font-size:9px;color:#94A3B8;word-break:break-all;}
+    .instructions{background:#1E293B;margin:0 20px 20px;padding:20px;border-radius:12px;border-left:4px solid #F59E0B;}
+    .instructions h2{color:#F59E0B;font-size:15px;margin-bottom:12px;}
+    .instructions ol{padding-left:20px;font-size:13px;line-height:2;color:#CBD5E1;}
+    .instructions code{background:#0F172A;padding:2px 6px;border-radius:4px;color:#7DD3FC;font-size:12px;}
+    footer{text-align:center;padding:20px;color:#475569;font-size:12px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🇬🇹 CNB Guatemala · Realidad Aumentada</h1>
+    <p>Primero Básico · 26 Experiencias WebAR · A-Frame + AR.js</p>
+    <div class="badge">⚡ Funciona en el navegador · Sin instalar apps</div>
+    <div class="user-badge">👩‍💻 DianaMorales03 · GitHub Pages</div>
+  </header>
+
+  <div class="instructions">
+    <h2>📋 ¿Cómo usar?</h2>
+    <ol>
+      <li>Imprimí el <strong>MARCADOR_HIRO.png</strong> (carpeta <code>markers/</code>)</li>
+      <li>Escaneá el QR con el celular → abre el navegador</li>
+      <li>Permitir acceso a la cámara</li>
+      <li>Apuntá al marcador Hiro → ¡contenido 3D en AR!</li>
+      <li>Presioná ℹ️ para ver los contenidos del bloque</li>
+    </ol>
+    <p style="margin-top:12px;font-size:12px;color:#94A3B8;">
+      🌐 Tu sitio: <code>https://DianaMorales03.github.io/cnb-primero-ar/</code>
+    </p>
+  </div>
+
+  <div class="grid">
+    <div class="card" style="border-top:4px solid #1E40AF">
+      <div class="card-header" style="background:#1E40AF">
+        <span class="emoji">🔢</span>
+        <div><div class="curso">Matemática</div><div class="tema">Álgebra y Patrones</div></div>
+        <span class="num">#01</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/01_Álgebra_y_Patrones_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 1</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/01_Álgebra_y_Patrones.html" class="btn" style="background:#1E40AF">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/01_Álgebra_y_Patrones.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #1E40AF">
+      <div class="card-header" style="background:#1E40AF">
+        <span class="emoji">🔢</span>
+        <div><div class="curso">Matemática</div><div class="tema">Estadística y Probabilidad</div></div>
+        <span class="num">#02</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/02_Estadística_y_Probabilidad_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 4</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/02_Estadística_y_Probabilidad.html" class="btn" style="background:#1E40AF">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/02_Estadística_y_Probabilidad.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #166534">
+      <div class="card-header" style="background:#166534">
+        <span class="emoji">🌽</span>
+        <div><div class="curso">Idiomas Mayas (Kiche)</div><div class="tema">Oralidad Maya K'iche</div></div>
+        <span class="num">#03</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/03_Oralidad_Maya_K'iche_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 1</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/03_Oralidad_Maya_K'iche.html" class="btn" style="background:#166534">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/03_Oralidad_Maya_K'iche.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #166534">
+      <div class="card-header" style="background:#166534">
+        <span class="emoji">🌽</span>
+        <div><div class="curso">Idiomas Mayas (Kiche)</div><div class="tema">Cosmovisión y Cultura</div></div>
+        <span class="num">#04</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/04_Cosmovisión_y_Cultura_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 4</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/04_Cosmovisión_y_Cultura.html" class="btn" style="background:#166534">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/04_Cosmovisión_y_Cultura.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #581C87">
+      <div class="card-header" style="background:#581C87">
+        <span class="emoji">📖</span>
+        <div><div class="curso">Comunicación y Lenguaje (Español)</div><div class="tema">Comunicación Oral</div></div>
+        <span class="num">#05</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/05_Comunicación_Oral_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 1</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/05_Comunicación_Oral.html" class="btn" style="background:#581C87">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/05_Comunicación_Oral.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #581C87">
+      <div class="card-header" style="background:#581C87">
+        <span class="emoji">📖</span>
+        <div><div class="curso">Comunicación y Lenguaje (Español)</div><div class="tema">Comprensión Lectora</div></div>
+        <span class="num">#06</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/06_Comprensión_Lectora_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 3</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/06_Comprensión_Lectora.html" class="btn" style="background:#581C87">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/06_Comprensión_Lectora.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #134E4A">
+      <div class="card-header" style="background:#134E4A">
+        <span class="emoji">✒️</span>
+        <div><div class="curso">Caligrafía</div><div class="tema">Técnica Caligráfica</div></div>
+        <span class="num">#07</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/07_Técnica_Caligráfica_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 1</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/07_Técnica_Caligráfica.html" class="btn" style="background:#134E4A">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/07_Técnica_Caligráfica.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #134E4A">
+      <div class="card-header" style="background:#134E4A">
+        <span class="emoji">✒️</span>
+        <div><div class="curso">Caligrafía</div><div class="tema">Letras y Palabras</div></div>
+        <span class="num">#08</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/08_Letras_y_Palabras_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 2</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/08_Letras_y_Palabras.html" class="btn" style="background:#134E4A">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/08_Letras_y_Palabras.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #7C2D12">
+      <div class="card-header" style="background:#7C2D12">
+        <span class="emoji">📚</span>
+        <div><div class="curso">Lectura</div><div class="tema">Fluidez Lectora</div></div>
+        <span class="num">#09</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/09_Fluidez_Lectora_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 1</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/09_Fluidez_Lectora.html" class="btn" style="background:#7C2D12">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/09_Fluidez_Lectora.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #7C2D12">
+      <div class="card-header" style="background:#7C2D12">
+        <span class="emoji">📚</span>
+        <div><div class="curso">Lectura</div><div class="tema">Comprensión e Interpretación</div></div>
+        <span class="num">#10</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/10_Comprensión_e_Interpretación_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 2</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/10_Comprensión_e_Interpretación.html" class="btn" style="background:#7C2D12">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/10_Comprensión_e_Interpretación.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #7F1D1D">
+      <div class="card-header" style="background:#7F1D1D">
+        <span class="emoji">🇬🇧</span>
+        <div><div class="curso">Comunicación y Lenguaje L3 (Inglés)</div><div class="tema">Speaking & Listening</div></div>
+        <span class="num">#11</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/11_Speaking_and_Listening_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 1</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/11_Speaking_and_Listening.html" class="btn" style="background:#7F1D1D">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/11_Speaking_and_Listening.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #7F1D1D">
+      <div class="card-header" style="background:#7F1D1D">
+        <span class="emoji">🇬🇧</span>
+        <div><div class="curso">Comunicación y Lenguaje L3 (Inglés)</div><div class="tema">Writing in English</div></div>
+        <span class="num">#12</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/12_Writing_in_English_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 3</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/12_Writing_in_English.html" class="btn" style="background:#7F1D1D">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/12_Writing_in_English.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #064E3B">
+      <div class="card-header" style="background:#064E3B">
+        <span class="emoji">🌿</span>
+        <div><div class="curso">Ciencias Naturales</div><div class="tema">Ecosistemas de Guatemala</div></div>
+        <span class="num">#13</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/13_Ecosistemas_de_Guatemala_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 2</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/13_Ecosistemas_de_Guatemala.html" class="btn" style="background:#064E3B">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/13_Ecosistemas_de_Guatemala.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #064E3B">
+      <div class="card-header" style="background:#064E3B">
+        <span class="emoji">🌿</span>
+        <div><div class="curso">Ciencias Naturales</div><div class="tema">Cuerpo Humano y Salud</div></div>
+        <span class="num">#14</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/14_Cuerpo_Humano_y_Salud_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 3</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/14_Cuerpo_Humano_y_Salud.html" class="btn" style="background:#064E3B">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/14_Cuerpo_Humano_y_Salud.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #78350F">
+      <div class="card-header" style="background:#78350F">
+        <span class="emoji">🏛️</span>
+        <div><div class="curso">Ciencias Sociales</div><div class="tema">Historia de Guatemala</div></div>
+        <span class="num">#15</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/15_Historia_de_Guatemala_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 3</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/15_Historia_de_Guatemala.html" class="btn" style="background:#78350F">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/15_Historia_de_Guatemala.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #78350F">
+      <div class="card-header" style="background:#78350F">
+        <span class="emoji">🏛️</span>
+        <div><div class="curso">Ciencias Sociales</div><div class="tema">Ciudadanía Democrática</div></div>
+        <span class="num">#16</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/16_Ciudadanía_Democrática_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 4</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/16_Ciudadanía_Democrática.html" class="btn" style="background:#78350F">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/16_Ciudadanía_Democrática.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #831843">
+      <div class="card-header" style="background:#831843">
+        <span class="emoji">🎵</span>
+        <div><div class="curso">Música</div><div class="tema">Sonido y Ritmo</div></div>
+        <span class="num">#17</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/17_Sonido_y_Ritmo_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 1</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/17_Sonido_y_Ritmo.html" class="btn" style="background:#831843">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/17_Sonido_y_Ritmo.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #831843">
+      <div class="card-header" style="background:#831843">
+        <span class="emoji">🎵</span>
+        <div><div class="curso">Música</div><div class="tema">Instrumentos Mayas</div></div>
+        <span class="num">#18</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/18_Instrumentos_Mayas_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 3</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/18_Instrumentos_Mayas.html" class="btn" style="background:#831843">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/18_Instrumentos_Mayas.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #312E81">
+      <div class="card-header" style="background:#312E81">
+        <span class="emoji">🎨</span>
+        <div><div class="curso">Artes Plásticas</div><div class="tema">Elementos del Arte</div></div>
+        <span class="num">#19</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/19_Elementos_del_Arte_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 1</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/19_Elementos_del_Arte.html" class="btn" style="background:#312E81">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/19_Elementos_del_Arte.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #312E81">
+      <div class="card-header" style="background:#312E81">
+        <span class="emoji">🎨</span>
+        <div><div class="curso">Artes Plásticas</div><div class="tema">Arte Guatemalteco</div></div>
+        <span class="num">#20</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/20_Arte_Guatemalteco_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 3</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/20_Arte_Guatemalteco.html" class="btn" style="background:#312E81">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/20_Arte_Guatemalteco.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #451A03">
+      <div class="card-header" style="background:#451A03">
+        <span class="emoji">💡</span>
+        <div><div class="curso">Emprendimiento y Productividad</div><div class="tema">Perfil Emprendedor</div></div>
+        <span class="num">#21</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/21_Perfil_Emprendedor_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 1</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/21_Perfil_Emprendedor.html" class="btn" style="background:#451A03">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/21_Perfil_Emprendedor.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #451A03">
+      <div class="card-header" style="background:#451A03">
+        <span class="emoji">💡</span>
+        <div><div class="curso">Emprendimiento y Productividad</div><div class="tema">Administración Financiera</div></div>
+        <span class="num">#22</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/22_Administración_Financiera_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 3</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/22_Administración_Financiera.html" class="btn" style="background:#451A03">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/22_Administración_Financiera.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #0C4A6E">
+      <div class="card-header" style="background:#0C4A6E">
+        <span class="emoji">💻</span>
+        <div><div class="curso">Tecnología de la Información</div><div class="tema">Herramientas Digitales</div></div>
+        <span class="num">#23</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/23_Herramientas_Digitales_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 1</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/23_Herramientas_Digitales.html" class="btn" style="background:#0C4A6E">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/23_Herramientas_Digitales.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #0C4A6E">
+      <div class="card-header" style="background:#0C4A6E">
+        <span class="emoji">💻</span>
+        <div><div class="curso">Tecnología de la Información</div><div class="tema">Seguridad en Internet</div></div>
+        <span class="num">#24</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/24_Seguridad_en_Internet_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 2</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/24_Seguridad_en_Internet.html" class="btn" style="background:#0C4A6E">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/24_Seguridad_en_Internet.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #1A2E05">
+      <div class="card-header" style="background:#1A2E05">
+        <span class="emoji">⚽</span>
+        <div><div class="curso">Educación Física</div><div class="tema">Capacidades Físicas</div></div>
+        <span class="num">#25</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/25_Capacidades_Físicas_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 1</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/25_Capacidades_Físicas.html" class="btn" style="background:#1A2E05">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/25_Capacidades_Físicas.html</div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="border-top:4px solid #1A2E05">
+      <div class="card-header" style="background:#1A2E05">
+        <span class="emoji">⚽</span>
+        <div><div class="curso">Educación Física</div><div class="tema">Deportes y Salud</div></div>
+        <span class="num">#26</span>
+      </div>
+      <div class="card-body">
+        <img src="qr/26_Deportes_y_Salud_QR.png" alt="QR" class="qr-img"/>
+        <div class="info">
+          <div class="bloque">Bloque 2</div>
+          <a href="https://DianaMorales03.github.io/cnb-primero-ar/ar/26_Deportes_y_Salud.html" class="btn" style="background:#1A2E05">🔗 Ver AR</a>
+          <div class="url-small">DianaMorales03.github.io/cnb-primero-ar/ar/26_Deportes_y_Salud.html</div>
+        </div>
+      </div>
+    </div></div>
+  <footer>CNB Guatemala 2024 · DianaMorales03 · Primero Básico · 26 experiencias WebAR</footer>
+</body>
+</html>
